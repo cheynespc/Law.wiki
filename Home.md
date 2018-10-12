@@ -12,7 +12,7 @@ Welcome to the Law wiki!
 
 [the Chicago manual of style 16th edition 2010](https://www.dropbox.com/s/k4b20dakc0ld7kq/mxdoccom_the-chicago-manual-of-style-16th-edition-2010-eng-.pdf?dl=0)
 
-https://image.ibb.co/k9X19U/download-2.jpg
+![styles](https://image.ibb.co/k9X19U/download-2.jpg)
 
 [Blacks Law 4th Edition](https://www.dropbox.com/s/btg12fgdrtwglou/BlacksLaw4th.pdf?dl=0)
 
