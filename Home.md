@@ -2,9 +2,11 @@ Welcome to the Law wiki!
 
 [1568 The Bishops Bible](https://www.dropbox.com/s/fw5rfy5d2ek7yd7/1568%20The%20Bishops%20Bible.pdf?dl=0)
 
-
+![bishops](https://image.ibb.co/imxCG9/download-4.jpg)
 
 [Jerusalem Bible](https://www.dropbox.com/s/njw3yilaf04dan1/Jerusalem_Bible_Readers_Edition.pdf?dl=0)
+
+![bible other](https://image.ibb.co/dtDr9U/download-5.jpg)
 
 [Annotated Australian Constitution John Quick, Robert Garran](https://www.dropbox.com/s/1h9xt09dikw7jxf/annotatedconstit00quicuoft.pdf?dl=0)
 
