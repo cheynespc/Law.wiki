@@ -1,6 +1,5 @@
 # Welcome to the Law wiki!
 
-<iframe width="1280" height="720" src="https://www.youtube.com/embed/8kNJQTacXGo" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 [Annotated Australian Constitution John Quick, Robert Garran](https://www.dropbox.com/s/1h9xt09dikw7jxf/annotatedconstit00quicuoft.pdf?dl=0)
 
