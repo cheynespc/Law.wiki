@@ -2,7 +2,7 @@ Welcome to the Law wiki!
 
 [1568 The Bishops Bible](https://www.dropbox.com/s/fw5rfy5d2ek7yd7/1568%20The%20Bishops%20Bible.pdf?dl=0)
 
-![bishops](https://image.ibb.co/hQE69U/9564368164-ecc99ae87b-o.jpg)
+
 
 [Jerusalem Bible](https://www.dropbox.com/s/njw3yilaf04dan1/Jerusalem_Bible_Readers_Edition.pdf?dl=0)
 
@@ -12,7 +12,11 @@ Welcome to the Law wiki!
 
 [the Chicago manual of style 16th edition 2010](https://www.dropbox.com/s/k4b20dakc0ld7kq/mxdoccom_the-chicago-manual-of-style-16th-edition-2010-eng-.pdf?dl=0)
 
+https://image.ibb.co/k9X19U/download-2.jpg
+
 [Blacks Law 4th Edition](https://www.dropbox.com/s/btg12fgdrtwglou/BlacksLaw4th.pdf?dl=0)
+
+![blacks](https://image.ibb.co/hZu3Op/download-1.jpg)
 
 [Closer Look at the Constitution](https://www.dropbox.com/s/oon6k2jn22ch7kb/CloserLook_Constitution.pdf?dl=0)
 
