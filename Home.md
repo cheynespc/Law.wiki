@@ -1,5 +1,9 @@
 Welcome to the Law wiki!
 
+[Bible King James Version](https://www.dropbox.com/s/fwl6r9t3x3r3zu8/Bible_King_James_Version.pdf?dl=0)
+
+![king james](https://image.ibb.co/nBeg9U/download-6.jpg)
+
 [1568 The Bishops Bible](https://www.dropbox.com/s/fw5rfy5d2ek7yd7/1568%20The%20Bishops%20Bible.pdf?dl=0)
 
 ![bishops](https://image.ibb.co/imxCG9/download-4.jpg)
