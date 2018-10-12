@@ -5,14 +5,6 @@
 
 ![aus constitution](https://image.ibb.co/hxRWb9/download.jpg)
 
-[the Chicago manual of style 16th edition 2010](https://www.dropbox.com/s/k4b20dakc0ld7kq/mxdoccom_the-chicago-manual-of-style-16th-edition-2010-eng-.pdf?dl=0)
-
-![styles](https://image.ibb.co/k9X19U/download-2.jpg)
-
-[Blacks Law 4th Edition](https://www.dropbox.com/s/btg12fgdrtwglou/BlacksLaw4th.pdf?dl=0)
-
-![blacks](https://image.ibb.co/hZu3Op/download-1.jpg)
-
 [Original 1900 Australian Constitution](https://www.dropbox.com/s/dio3m6alhoz4f1w/cth1_doc_1900.pdf?dl=0)
 
 ![act](https://image.ibb.co/nsFzw9/download-3.jpg)
