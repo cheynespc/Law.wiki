@@ -24,4 +24,4 @@ Welcome to the Law wiki!
 
 [Original 1900 Australian Constitution](https://www.dropbox.com/s/dio3m6alhoz4f1w/cth1_doc_1900.pdf?dl=0)
 
-![act](Original 1900 Australian Constitution)
+![act](https://image.ibb.co/nsFzw9/download-3.jpg)
